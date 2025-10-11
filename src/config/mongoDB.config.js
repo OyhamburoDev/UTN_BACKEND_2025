@@ -9,6 +9,7 @@ async function connectMongoDB() {
   try {
     await mongoose.connect(ENVIRONMENT.MONGO_DB_CONNECTION_STRING, {
       timeoutMS: 60000,
+      socketTimeoutMS: 60000,
     });
     console.log("La conección con mongoDB fue exitosa");
   } catch (error) {

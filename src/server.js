@@ -57,6 +57,13 @@ app.get("/api/ping", (request, response) => {
   });
 });
 
+app.get("/api/healh-check", (request, response) => {
+  response.send({
+    ok: true,
+    message: "pong",
+  });
+});
+
 app.use("/api/workspace", workspace_router);
 app.use("/api/auth", auth_router);
 
